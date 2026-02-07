@@ -1,1 +1,3 @@
 # SimpleAI
+
+Simple AI Project
